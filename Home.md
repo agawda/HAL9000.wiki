@@ -9,3 +9,7 @@ Our Estimations:
 | MON | REAL FRI| OPT FRI | Retrieving from database |
 | WEN | | | |
 | FRI | | | |
+
+16.08-18.08 Initially configured GiT and SpringBoot App
+21.08-22.08 Adding database and some other basic things
+23.08-25.08 Some working demo

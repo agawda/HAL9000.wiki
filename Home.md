@@ -25,3 +25,7 @@ Our Estimations:
 - Autodeploy via Jenkins after merging to master
 #### 23.08-25.08 Some working demo
 - Some basic scrapper
+
+## Architecture
+Our design of architecture.
+![Image of Yaktocat](https://octodex.github.com/images/yaktocat.png)

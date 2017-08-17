@@ -11,6 +11,18 @@ Our Estimations:
 | FRI | | | |
 
 #### 16.08-18.08 Initially configured GiT and SpringBoot App
-#### 21.08-22.08 Adding database and some other basic things
-- a
+- Git branching (master, dev, features) + collaborators
+- Waffle
+- Jenkins, Travis
+- Working SpringBoot App
+- README, gitignore, POM
+#### 21.08-22.08 Adding database and some GUI
+- Wiki - estimates
+- Sonar, Sonarcloud
+- Connecting to Postgre with Hibernate
+- Eventual SQL scripts
+- Dummy data
+- Basic View Thymeleaf
+- Autodeploy via Jenkins after merging to master
 #### 23.08-25.08 Some working demo
+- Some basic scrapper

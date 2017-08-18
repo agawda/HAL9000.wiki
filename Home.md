@@ -12,11 +12,8 @@ Our Estimations:
 
 #### 21.08-22.08 Adding database and some GUI
 - Wiki - estimates
-- Sonar, Sonarcloud
 - Connecting to Postgres with Hibernate
 - Eventual SQL scripts with dummy data
-- Basic view Thymeleaf
-- Autodeploy via Jenkins after merging to master
 #### 23.08-25.08 Some working demo
 - Some basic scrapper
 

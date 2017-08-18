@@ -1,21 +1,15 @@
-# Welcome to the HALL9000 wiki!
+# Welcome to the HAL9000 wiki!
 
 ## Estimations
 Our Estimations:
 
 |DAY  |     PES     |  REAL |  OPT|
 |----------|:-------------:|:------:|---:|
-| FRI | Not working stub | POM + configured SpringBoot app which does nothing | Displaying Main Page |
-| MON | REAL FRI| OPT FRI | Retrieving from database |
-| WEN | | | |
-| FRI | | | |
+| MON | Not working stub | POM + configured SpringBoot app which does nothing, gitignore, Git branching | Displaying Main Page, README |
+| WEN | REAL + OPT FRI, Waffle| Retrieving data from database, Sonar/SonarCloud | Jenkins, Travis configured, Maven plugins(pom) |
+| FRI | REAL + OPT WED | Basic Thymeleaf view | Multiple Thymeleaf views completed |
+| MON |  | | |
 
-#### 16.08-18.08 Initially configured GiT and SpringBoot App
-- Git branching (master, dev, features) + collaborators
-- Waffle
-- Jenkins, Travis
-- Working SpringBoot App
-- README, gitignore, POM
 #### 21.08-22.08 Adding database and some GUI
 - Wiki - estimates
 - Sonar, Sonarcloud

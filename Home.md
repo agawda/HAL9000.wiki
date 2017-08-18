@@ -10,12 +10,12 @@ Our Estimations:
 | FRI | REAL + OPT WED | Basic Thymeleaf view | Multiple Thymeleaf views completed |
 | MON |  | | |
 
-#### 21.08-22.08 Adding database and some GUI
-- Wiki - estimates
 - Connecting to Postgres with Hibernate
 - Eventual SQL scripts with dummy data
-#### 23.08-25.08 Some working demo
 - Some basic scrapper
+- Robot can get data from 1 source
+- Robot can get data from multiple sources
+- Storing all required data in database
 
 ## Architecture
 Our design of architecture.

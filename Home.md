@@ -1,6 +1,6 @@
 # Welcome to the HAL9000 wiki!
 
-## Estimations
+## Estimates:
 Our Estimations:
 
 |DAY  |     PES     |  REAL |  OPT|
@@ -10,6 +10,7 @@ Our Estimations:
 | FRI | REAL + OPT WED | Basic Thymeleaf view | Multiple Thymeleaf views completed |
 | MON |  | | |
 
+## Next things we plan to do:
 - Connecting to Postgres with Hibernate
 - Eventual SQL scripts with dummy data
 - Some basic scrapper

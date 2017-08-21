@@ -3,7 +3,7 @@
 ## Estimates:
 Our Estimations:
 
-|DAY  |     PES     |  REAL |  OPT|
+| Demo Date | Pesimistic | Realistic | Optimistic |
 |----------|:-------------:|:------:|---:|
 | MON | Not working stub | POM + configured SpringBoot app which does nothing, gitignore, Git branching | Displaying Main Page, README |
 | WEN | REAL + OPT FRI, Waffle| Retrieving data from database, Sonar/SonarCloud | Jenkins, Travis configured, Maven plugins(pom) |

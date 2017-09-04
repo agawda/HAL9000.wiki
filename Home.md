@@ -10,15 +10,8 @@ Our Estimations:
 | FRI 25 VIII | REAL + OPT WED | Basic Thymeleaf view | Multiple Thymeleaf views completed |
 | MON 28 VIII | REAL + OPT FRI | Logger + Tests 50%+ | Conversion between Google Book and general book DTO |
 | WEN 30 VIII | REAL + OPT MON | Storing mock data in database | Retrieving mock data from database and displaying in a view |
-| FRI 01 IX | REAL + OPT WED | Storing and retrieving production data in/from database | Simple ready to use app with view database and view working |
+| MON 04 IX | REAL + OPT WED | Storing and retrieving production data in/from database | Simple ready to use app with view database and view working |
 
-## Next things we plan to do:
-- Connecting to Postgres with Hibernate
-- Eventual SQL scripts with dummy data
-- Some basic scrapper
-- Robot can get data from 1 source
-- Robot can get data from multiple sources
-- Storing all required data in database
 
 ## Architecture
 Our design of architecture.

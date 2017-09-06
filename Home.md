@@ -16,4 +16,4 @@ Our Estimations:
 
 ## Architecture
 Our design of architecture.
-![Image](https://epam-my.sharepoint.com/personal/michal_partacz_epam_com/_layouts/15/guestaccess.aspx?docid=0851e24547ed84394abbbddc3a2f44c0f&authkey=AZudAblibfxaVfFqal6teU4&expiration=2017-08-24T13%3a21%3a52.000Z)
+![Image](https://raw.githubusercontent.com/agawda/HAL9000/user-documentation/project-architecture.jpg)
